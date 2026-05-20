@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaX Technology</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-text">NovaX</div>
+  </div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="bg"></canvas>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">NovaX</div>
+
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+
+    <div class="hero-content glass">
+
+      <span class="hero-subtitle">
+        FUTURE TECHNOLOGY
+      </span>
+
+      <h1>
+        Building<br>
+        The Digital<br>
+        Future
+      </h1>
+
+      <p>
+        Cinematic AI-powered experiences engineered for the next generation.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="primary-btn">Get Started</button>
+        <button class="secondary-btn">Explore</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+
+    <div class="about-left">
+      <span class="section-tag">ABOUT</span>
+
+      <h2>
+        Engineering Tomorrow’s Innovation
+      </h2>
+
+      <p>
+        We design immersive futuristic systems powered by AI,
+        3D technologies, cinematic interfaces, and high-performance architecture.
+      </p>
+    </div>
+
+    <div class="about-right">
+
+      <div class="counter-card glass">
+        <h3 data-target="120">0</h3>
+        <span>Projects</span>
+      </div>
+
+      <div class="counter-card glass">
+        <h3 data-target="40">0</h3>
+        <span>Countries</span>
+      </div>
+
+      <div class="counter-card glass">
+        <h3 data-target="15">0</h3>
+        <span>Years</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Services -->
+  <section class="services section" id="services">
+
+    <div class="section-title">
+      <span class="section-tag">SERVICES</span>
+      <h2>Premium Technology Solutions</h2>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card glass tilt">
+        <div class="icon">⚡</div>
+        <h3>Artificial Intelligence</h3>
+        <p>Advanced machine learning systems and intelligent automation.</p>
+      </div>
+
+      <div class="service-card glass tilt">
+        <div class="icon">🚀</div>
+        <h3>Cloud Infrastructure</h3>
+        <p>Scalable next-generation digital architecture.</p>
+      </div>
+
+      <div class="service-card glass tilt">
+        <div class="icon">🌌</div>
+        <h3>3D Experiences</h3>
+        <p>Immersive cinematic interfaces and futuristic visuals.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+  <section class="projects section" id="projects">
+
+    <div class="section-title">
+      <span class="section-tag">PROJECTS</span>
+      <h2>Innovation Showcase</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="project-card glass tilt">
+        <div class="overlay"></div>
+        <h3>Quantum UI</h3>
+      </div>
+
+      <div class="project-card glass tilt">
+        <div class="overlay"></div>
+        <h3>Cyber Vision</h3>
+      </div>
+
+      <div class="project-card glass tilt">
+        <div class="overlay"></div>
+        <h3>AI Matrix</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Team -->
+  <section class="team section" id="team">
+
+    <div class="section-title">
+      <span class="section-tag">TEAM</span>
+      <h2>Elite Visionaries</h2>
+    </div>
+
+    <div class="team-grid">
+
+      <div class="team-card glass tilt">
+        <div class="avatar"></div>
+        <h3>Alexander Reed</h3>
+        <span>Founder & CEO</span>
+      </div>
+
+      <div class="team-card glass tilt">
+        <div class="avatar"></div>
+        <h3>Emma Solaris</h3>
+        <span>Creative Director</span>
+      </div>
+
+      <div class="team-card glass tilt">
+        <div class="avatar"></div>
+        <h3>Lucas Orion</h3>
+        <span>Lead Engineer</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+
+    <div class="section-title">
+      <span class="section-tag">CONTACT</span>
+      <h2>Start The Future</h2>
+    </div>
+
+    <div class="contact-box glass">
+
+      <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+
+        <button class="primary-btn">
+          Send Message
+        </button>
+      </form>
+
+      <div class="contact-info">
+        <h3>Global Headquarters</h3>
+        <p>Casablanca, Morocco</p>
+
+        <div class="socials">
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">NovaX</div>
+
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Projects</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <p>© 2026 NovaX Technologies</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
